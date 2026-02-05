@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam Daniel Vincy | AI & Data Science Student</title>
+    <meta name="description" content="AI & Data Science Student specializing in backend development and machine learning solutions">
+    <meta name="keywords" content="AI, Data Science, Backend Developer, Machine Learning, Python, Flask">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div id="loading-screen">
+        <div class="loader-container">
+            <div class="logo-spinner">
+                <div class="spinner-ring"></div>
+                <div class="logo-text">SDV</div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+                <div class="progress-text">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="logo">Sam<span>DV</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active">Home</a></li>
+                <li><a href="#overview" class="nav-item">Overview</a></li>
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#projects" class="nav-item">Projects</a></li>
+                <li><a href="#certifications" class="nav-item">Certifications</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-sun sun-icon"></i>
+                    <i class="fas fa-moon moon-icon"></i>
+                </button>
+                <div class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div id="particles-js"></div>
+        <!-- Floating Shapes -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <!-- Gold Lines Animation -->
+        <div class="gold-lines">
+            <div class="gold-line"></div>
+            <div class="gold-line"></div>
+            <div class="gold-line"></div>
+            <div class="gold-line"></div>
+        </div>
+        <div class="container">
+            <div class="home-content" data-aos="fade-up" data-aos-duration="1000">
+                <h1 class="home-title">Sam Daniel Vincy</h1>
+                <h2 class="home-subtitle">AI & Data Science Student | Backend Developer</h2>
+                <p class="home-description">Passionate about building intelligent systems using machine learning and backend technologies. Interested in solving real-world problems through AI-driven solutions.</p>
+                <div class="home-buttons">
+                    <a href="#" class="btn btn-primary">
+                        <i class="fas fa-download"></i>
+                        View CV
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <i class="fas fa-code"></i>
+                        View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i>
+                        Contact
+                    </a>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="scroll-arrow"></div>
+                    <span class="scroll-text">Scroll Down</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">Overview</h2>
+            <div class="overview-content">
+                <div class="overview-text" data-aos="fade-up" data-aos-delay="100">
+                    <p>Passionate AI researcher and ML engineer dedicated to pushing the boundaries of artificial intelligence. Leveraging a strong foundation in machine learning, I design and implement cutting-edge solutions that bridge the gap between theoretical research and practical applications. My expertise spans across deep learning, computer vision, and backend development, enabling me to create end-to-end AI systems that solve real-world problems.</p>
+                </div>
+                <div class="role-cards" data-aos="fade-up" data-aos-delay="200">
+                    <!-- Flip Card 1 - Machine Learning Developer -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <div class="role-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h3>Machine Learning & AI Developer</h3>
+                                <p>Designing and implementing ML models for complex problem-solving with focus on performance optimization.</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Expertise Areas</h3>
+                                <p>Building scalable ML pipelines and deploying models to production environments.</p>
+                                <div class="skills-list">
+                                    <span class="skill-tag">TensorFlow</span>
+                                    <span class="skill-tag">PyTorch</span>
+                                    <span class="skill-tag">Scikit-learn</span>
+                                    <span class="skill-tag">MLOps</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 2 - AI Researcher -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <div class="role-icon">
+                                    <i class="fas fa-microscope"></i>
+                                </div>
+                                <h3>AI Researcher</h3>
+                                <p>Exploring cutting-edge AI techniques and contributing to research in computer vision and deep learning.</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Research Focus</h3>
+                                <p>Published research on edge AI deployment and computer vision applications.</p>
+                                <div class="skills-list">
+                                    <span class="skill-tag">Computer Vision</span>
+                                    <span class="skill-tag">NLP</span>
+                                    <span class="skill-tag">Deep Learning</span>
+                                    <span class="skill-tag">Research</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 3 - Backend Developer -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <div class="role-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <h3>Backend Developer</h3>
+                                <p>Building scalable backend systems and APIs that power AI applications and data processing pipelines.</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Backend Skills</h3>
+                                <p>Developing robust REST APIs and microservices architecture.</p>
+                                <div class="skills-list">
+                                    <span class="skill-tag">Flask</span>
+                                    <span class="skill-tag">Node.js</span>
+                                    <span class="skill-tag">REST APIs</span>
+                                    <span class="skill-tag">Docker</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 4 - Data Engineer -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <div class="role-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h3>Data Engineer</h3>
+                                <p>Architecting data pipelines and infrastructure for efficient data processing and model deployment.</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h3>Data Engineering</h3>
+                                <p>Building ETL pipelines and data warehousing solutions.</p>
+                                <div class="skills-list">
+                                    <span class="skill-tag">SQL</span>
+                                    <span class="skill-tag">MongoDB</span>
+                                    <span class="skill-tag">ETL</span>
+                                    <span class="skill-tag">Data Pipelines</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-aos="fade-up" data-aos-delay="100">I'm an enthusiastic AI & Data Science student driven by curiosity and creativity. From designing backend systems with Flask to experimenting with deep learning models, I love bridging the gap between data and intelligent applications.</p>
+                    <p data-aos="fade-up" data-aos-delay="200">My educational journey in computer science has equipped me with a strong foundation in algorithms, data structures, and software development principles. I've participated in several hackathons where I've applied my skills to create innovative solutions to real-world problems.</p>
+                    <p data-aos="fade-up" data-aos-delay="300">When I'm not coding or training models, you can find me exploring new technologies, contributing to open-source projects, or sharing my knowledge through technical blogs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            
+            <!-- Programming Languages -->
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                <div class="category-header">
+                    <i class="fas fa-laptop-code category-icon"></i>
+                    <h3>Programming Languages</h3>
+                </div>
+                <div class="skills-showcase">
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+                        </div>
+                        <h4>Python</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+                        </div>
+                        <h4>JavaScript</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+                        </div>
+                        <h4>Java</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++">
+                        </div>
+                        <h4>C++</h4>
+                        <p>Beginner</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI & Machine Learning -->
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                <div class="category-header">
+                    <i class="fas fa-brain category-icon"></i>
+                    <h3>AI & Machine Learning</h3>
+                </div>
+                <div class="skills-showcase">
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow">
+                        </div>
+                        <h4>TensorFlow</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch">
+                        </div>
+                        <h4>PyTorch</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="skill-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn">
+                        </div>
+                        <h4>Scikit-learn</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="skill-logo">
+                            <img src="https://opencv.org/wp-content/uploads/2022/05/logo.png" alt="OpenCV">
+                        </div>
+                        <h4>OpenCV</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="skill-logo">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Pandas_mark.svg" alt="Pandas">
+                        </div>
+                        <h4>Pandas</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy">
+                        </div>
+                        <h4>NumPy</h4>
+                        <p>Advanced</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Development -->
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                <div class="category-header">
+                    <i class="fas fa-code category-icon"></i>
+                    <h3>Web Development</h3>
+                </div>
+                <div class="skills-showcase">
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                        </div>
+                        <h4>React.js</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask">
+                        </div>
+                        <h4>Flask</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js">
+                        </div>
+                        <h4>Node.js</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                        </div>
+                        <h4>HTML5</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                        </div>
+                        <h4>CSS3</h4>
+                        <p>Advanced</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Databases -->
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="400">
+                <div class="category-header">
+                    <i class="fas fa-database category-icon"></i>
+                    <h3>Databases</h3>
+                </div>
+                <div class="skills-showcase">
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+                        </div>
+                        <h4>MySQL</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                        </div>
+                        <h4>MongoDB</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL">
+                        </div>
+                        <h4>PostgreSQL</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite">
+                        </div>
+                        <h4>SQLite</h4>
+                        <p>Advanced</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Technologies -->
+            <div class="skill-category" data-aos="fade-up" data-aos-delay="500">
+                <div class="category-header">
+                    <i class="fas fa-tools category-icon"></i>
+                    <h3>Tools & Technologies</h3>
+                </div>
+                <div class="skills-showcase">
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="600">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+                        </div>
+                        <h4>Git</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="700">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker">
+                        </div>
+                        <h4>Docker</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="800">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code">
+                        </div>
+                        <h4>VS Code</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="900">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter">
+                        </div>
+                        <h4>Jupyter</h4>
+                        <p>Advanced</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="1000">
+                        <div class="skill-logo">
+                            <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman">
+                        </div>
+                        <h4>Postman</h4>
+                        <p>Intermediate</p>
+                    </div>
+                    <div class="skill-item" data-aos="zoom-in" data-aos-delay="1100">
+                        <div class="skill-logo">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux">
+                        </div>
+                        <h4>Linux</h4>
+                        <p>Intermediate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <!-- Project Filters -->
+            <div class="project-filters" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="datascience">Data Science</button>
+            </div>
+
+            <!-- Projects Carousel -->
+            <div class="carousel-container">
+                <div class="carousel-wrapper" id="projectCarousel">
+                    <div class="project-card" data-category="datascience">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Fire Detection Project">
+                            <div class="project-overlay">
+                                <a href="https://github.com/samdanielvincy/fire-detection" class="project-github-btn" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                    <span>View on GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-number">01</div>
+                            <h3>Fire Detection for the Visually Impaired</h3>
+                            <p>IoT + AI solution that detects fire and guides blind users with audio alerts. Built with NodeMCU and a DL model.</p>
+                            <div class="project-tags">
+                                <span>PyTorch</span>
+                                <span>IoT</span>
+                                <span>Computer Vision</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="datascience">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Emotion Detection Model">
+                            <div class="project-overlay">
+                                <a href="https://github.com/samdanielvincy/emotion-detection" class="project-github-btn" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                    <span>View on GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-number">02</div>
+                            <h3>Emotion Detection Model</h3>
+                            <p>A CNN-based image classifier to detect emotions for a hackathon task. Achieved 92% accuracy on test data.</p>
+                            <div class="project-tags">
+                                <span>TensorFlow</span>
+                                <span>Keras</span>
+                                <span>Deep Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="No-Code ML Platform">
+                            <div class="project-overlay">
+                                <a href="https://github.com/samdanielvincy/nocode-ml" class="project-github-btn" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                    <span>View on GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-number">03</div>
+                            <h3>No-Code ML Platform</h3>
+                            <p>A Flask interface that automates machine learning training for non-coders. Supports classification and regression tasks.</p>
+                            <div class="project-tags">
+                                <span>Flask</span>
+                                <span>Scikit-learn</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="backend">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="REST API Project">
+                            <div class="project-overlay">
+                                <a href="https://github.com/samdanielvincy/rest-api" class="project-github-btn" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                    <span>View on GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-number">04</div>
+                            <h3>Student Management API</h3>
+                            <p>RESTful API for student management system with JWT authentication and comprehensive CRUD operations.</p>
+                            <div class="project-tags">
+                                <span>Flask</span>
+                                <span>MySQL</span>
+                                <span>JWT</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="frontend">
+                        <div class="project-img">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dashboard Project">
+                            <div class="project-overlay">
+                                <a href="https://github.com/samdanielvincy/dashboard" class="project-github-btn" target="_blank">
+                                    <i class="fab fa-github"></i>
+                                    <span>View on GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-number">05</div>
+                            <h3>Analytics Dashboard</h3>
+                            <p>Interactive data visualization dashboard with real-time updates and responsive design.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Chart.js</span>
+                                <span>Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-nav">
+                <button class="carousel-btn" id="prevProject"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn" id="nextProject"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="carousel-dots" id="projectDots"></div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <p class="cert-intro">Professional certifications and achievements in AI, Machine Learning, and Software Development</p>
+            
+            <div class="cert-carousel">
+                <div class="cert-wrapper">
+                    <!-- Certificate 1 -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="TensorFlow Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>TensorFlow Developer Certificate</h3>
+                            <div class="cert-issuer">
+                                <i class="fab fa-google"></i>
+                                <span>Google</span>
+                            </div>
+                            <p>Professional certification demonstrating proficiency in using TensorFlow for building and training ML models.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: December 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="AWS Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>AWS Machine Learning Specialty</h3>
+                            <div class="cert-issuer">
+                                <i class="fab fa-aws"></i>
+                                <span>Amazon Web Services</span>
+                            </div>
+                            <p>Validates expertise in designing, building, and deploying ML solutions on AWS cloud platform.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: October 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Deep Learning Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Deep Learning Specialization</h3>
+                            <div class="cert-issuer">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Coursera - DeepLearning.AI</span>
+                            </div>
+                            <p>Comprehensive specialization covering neural networks, CNNs, RNNs, and sequence models.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: August 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Python Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Python for Data Science</h3>
+                            <div class="cert-issuer">
+                                <i class="fab fa-python"></i>
+                                <span>IBM</span>
+                            </div>
+                            <p>Professional certification in Python programming for data analysis and scientific computing.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: June 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 5 -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Backend Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Backend Development with Flask</h3>
+                            <div class="cert-issuer">
+                                <i class="fas fa-code"></i>
+                                <span>Udemy</span>
+                            </div>
+                            <p>Comprehensive course covering REST APIs, authentication, database integration, and deployment.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: April 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 6 -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Data Science Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Data Science Professional</h3>
+                            <div class="cert-issuer">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>DataCamp</span>
+                            </div>
+                            <p>Professional certification in data science methodologies, statistical analysis, and visualization.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: February 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Duplicate cards for infinite scroll effect -->
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="TensorFlow Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>TensorFlow Developer Certificate</h3>
+                            <div class="cert-issuer">
+                                <i class="fab fa-google"></i>
+                                <span>Google</span>
+                            </div>
+                            <p>Professional certification demonstrating proficiency in using TensorFlow for building and training ML models.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: December 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="AWS Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>AWS Machine Learning Specialty</h3>
+                            <div class="cert-issuer">
+                                <i class="fab fa-aws"></i>
+                                <span>Amazon Web Services</span>
+                            </div>
+                            <p>Validates expertise in designing, building, and deploying ML solutions on AWS cloud platform.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: October 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Deep Learning Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Deep Learning Specialization</h3>
+                            <div class="cert-issuer">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Coursera - DeepLearning.AI</span>
+                            </div>
+                            <p>Comprehensive specialization covering neural networks, CNNs, RNNs, and sequence models.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: August 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Python Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Python for Data Science</h3>
+                            <div class="cert-issuer">
+                                <i class="fab fa-python"></i>
+                                <span>IBM</span>
+                            </div>
+                            <p>Professional certification in Python programming for data analysis and scientific computing.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: June 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Backend Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Backend Development with Flask</h3>
+                            <div class="cert-issuer">
+                                <i class="fas fa-code"></i>
+                                <span>Udemy</span>
+                            </div>
+                            <p>Comprehensive course covering REST APIs, authentication, database integration, and deployment.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: April 2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-image">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Data Science Certificate">
+                            <span class="cert-badge">Verified</span>
+                        </div>
+                        <div class="cert-content">
+                            <h3>Data Science Professional</h3>
+                            <div class="cert-issuer">
+                                <i class="fas fa-chart-bar"></i>
+                                <span>DataCamp</span>
+                            </div>
+                            <p>Professional certification in data science methodologies, statistical analysis, and visualization.</p>
+                            <div class="cert-date">
+                                <i class="fas fa-calendar"></i>
+                                <span>Issued: February 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js">
+    
+</script>
+
+    <!-- Contact Section -->
+    <section id="contact" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-intro">Have a project in mind or want to discuss a collaboration? Let's connect!</p>
+            
+            <div class="contact-container">
+                <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>samdanielvincy1029@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 82483 39805</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Chidambaram ,Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/SamDanielVincy" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sam-daniel-vincy" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        
+                        </a>
+                    </div>
+                </div>
+                
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Sam Daniel Vincy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img class="lightbox-img" src="/placeholder.svg" alt="">
+        </div>
+    </div>
+    <!-- Add this after the existing lightbox -->
+<!-- Certification Lightbox -->
+<!-- Add this after the existing lightbox -->
+<!-- Certification Lightbox -->
+<div id="certLightbox" class="lightbox">
+    <div class="lightbox-content">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-img" src="" alt="Certificate">
+    </div>
+</div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
